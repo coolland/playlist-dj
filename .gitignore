@@ -1,0 +1,13 @@
+# API anahtarları ve OAuth token'ları — ASLA commit edilmez
+.env
+.cache
+
+# Çalışma çıktıları
+bpm_cache.json
+backup_*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
